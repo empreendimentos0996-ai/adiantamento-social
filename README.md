@@ -1,1 +1,1 @@
-# adiantamento-social
+# # Adiantamento Social — Indique e Evolua Sistema de indicações com cadastro de participantes, códigos individuais, pontuação e níveis. Níveis: Bronze: 0 a 9 pontos; Prata: 10 a 19; Ouro: 20 a 29; Diamante: 30 a 39; Grão-Mestre: 40 ou mais. Cada indicação aprovada vale 1 ponto; pendentes não geram ponto. Tecnologia: Cloudflare Workers, Cloudflare D1, HTML/CSS/JavaScript. Segurança: autenticação e painel administrativo devem ser concluídos antes da produção; participação não garante benefício.
